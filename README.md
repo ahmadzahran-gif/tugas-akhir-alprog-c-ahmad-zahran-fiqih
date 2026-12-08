@@ -116,8 +116,6 @@ Contoh alur penggunaan:
 - Program belum menyediakan fitur edit atau hapus data anime.
 - Program hanya berjalan melalui terminal dan belum memiliki antarmuka grafis.
 
-## 11. Sumber
-
 ## 11. Sumber dan Referensi
 
 1. **Materi Perkuliahan Algoritma dan Pemrograman C** — Digunakan sebagai dasar penerapan konsep variabel, percabangan, perulangan, fungsi, array, struct, sorting, dan searching.
