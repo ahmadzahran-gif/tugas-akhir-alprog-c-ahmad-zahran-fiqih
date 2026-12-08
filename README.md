@@ -1,8 +1,9 @@
 # Sistem Pencatatan dan Pemantauan Progres Watchlist Anime
 
 **Nama: Ahmad Zahran Fiqih**
-**Kelas:** 1B   
-**Mata Kuliah:** Algoritma dan Pemrograman 
+
+**Kelas: 1B**   
+**Mata Kuliah: Algoritma dan Pemrograman** 
 
 ## 1. Deskripsi Proyek
 
