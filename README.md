@@ -125,3 +125,6 @@ Contoh alur penggunaan:
 3. **cppreference – C Language Reference:** https://en.cppreference.com/w/c — Referensi pendukung untuk memahami bahasa C dan pustaka standarnya.
 4. **GNU Compiler Collection (GCC) Documentation:** https://gcc.gnu.org/onlinedocs/ — Referensi penggunaan compiler GCC.
 5. **OpenAI ChatGPT** — Digunakan sebagai alat bantu untuk berdiskusi mengenai pemilihan ide, rancangan program, pemahaman konsep, pengembangan kode, serta penyusunan dokumentasi. Rincian penggunaan AI dijelaskan dalam [penggunaan-ai.md](docs/penggunaan-ai.md).
+
+## 12. Link Video
+https://youtu.be/W9_Ms4jkJ60
